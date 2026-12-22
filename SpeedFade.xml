@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GMA3 DataVersion="2.5.1.1">
+  <UserPlugin Name="SpeedFade" Author="rmennes" Version="0.1.0.0" Path="SpeedFade">
+    <ComponentLua Name="SpeedFade" FileName="SpeedFade.lua"/>
+  </UserPlugin>
+</GMA3>
