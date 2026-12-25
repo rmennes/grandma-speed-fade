@@ -2,7 +2,7 @@
 
 A grandMA3 Lua plugin that fades a speed master from one BPM to another over a set time. grandMA3 has no built-in way to do this: `Master 3.1 At BPM 120 Fade 5` sets the value immediately and ignores `Fade`.
 
-Developed for grandMA3 2.5.1.1. **Not yet verified on a real console**; please report what you see.
+Developed for grandMA3 2.5.1.1. 
 
 ## Install
 
