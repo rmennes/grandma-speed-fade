@@ -45,8 +45,8 @@ local function parseFade(fields)
     if master < 1 or master ~= math.floor(master) then
         return nil, "master must be a whole number of 1 or more"
     end
-    if toBpm <= 0 or (fromBpm ~= nil and fromBpm <= 0) then
-        return nil, "BPM values must be above 0"
+    if toBpm < 0 or (fromBpm ~= nil and fromBpm < 0) then
+        return nil, "BPM values must be 0 or above"
     end
     if seconds <= 0 or seconds > MAX_SECONDS then
         return nil, "seconds must be between 0 and " .. MAX_SECONDS
