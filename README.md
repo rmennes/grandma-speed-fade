@@ -23,6 +23,8 @@ Plugin "SpeedFade" "stop[,<master>]"
 | `Plugin "SpeedFade" "1,120,10"` | Master 3.1 fades from its current value to 120 BPM in 10 s |
 | `Plugin "SpeedFade" "1,120,10,s"` | Same, with an S curve |
 | `Plugin "SpeedFade" "1,120,10,log,60"` | Fades from 60 BPM with a log curve |
+| `Plugin "SpeedFade" "1,0,10"` | Fades to a full stop |
+| `Plugin "SpeedFade" "1,120,10,lin,0"` | Fades up from a full stop |
 | `Plugin "SpeedFade" "stop"` | Stops every running fade |
 | `Plugin "SpeedFade" "stop,1"` | Stops the fade on Master 3.1 |
 
